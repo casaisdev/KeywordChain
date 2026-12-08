@@ -13,7 +13,7 @@
     "smart-contract",
     "blockchain"
   ],
-  "author": "Martín Casais",
+  "author": "Mart\u00edn Casais",
   "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
@@ -22,5 +22,13 @@
   },
   "dependencies": {
     "dotenv": "^16.6.1"
+  },
+  "overrides": {
+    "ethers": {
+      "ws": "^8.23.1"
+    },
+    "lodash": "^4.18.1",
+    "serialize-javascript": "^7.1.5",
+    "tmp": "^0.2.7"
   }
 }
