@@ -7,7 +7,7 @@ The `KeywordChain` project is a blockchain-based application that allows users t
 The contract has been successfully verified on both Etherscan and Sourcify.
 
 - **Smart Contract**: Deployed on the Sepolia test network.
-- **Frontend**: Deployed on Vercel at [KeywordChain](https://keyword-chain.casaislabs.com/).
+- **Frontend**: Deployed on Vercel at [KeywordChain](https://keyword-chain.martincasais.com/).
 
 ---
 
@@ -67,7 +67,7 @@ The contract has been successfully verified on both Etherscan and Sourcify.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/casaislabs/KeywordChain.git
+   git clone https://github.com/casaisdev/KeywordChain.git
    cd KeywordChain/smart-contract
    ```
 

@@ -13,7 +13,7 @@
     "smart-contract",
     "blockchain"
   ],
-  "author": "CasaisLabs",
+  "author": "Martín Casais",
   "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
